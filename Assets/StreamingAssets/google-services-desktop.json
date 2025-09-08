@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "747052144988",
+    "project_id": "ar-escape-room-poc",
+    "storage_bucket": "ar-escape-room-poc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:747052144988:android:56bcc9ba0b36856abe0999",
+        "android_client_info": {
+          "package_name": "com.apexmotion.arescape"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBczY62QzmCLtM_5VULfr2JtFsUQk0LUXk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
